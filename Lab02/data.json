@@ -1,0 +1,27 @@
+{
+    "chart_title": "Sample Chart Data",
+    "data_points": [
+        {
+            "Device": "Phone",
+            "Amount": 100
+        },
+        {
+            "Device": "Tablet/iPad",
+            "Amount": 200
+        },
+        {
+            "Device": "Computer/Laptop",
+            "Amount": 300
+        },
+        {
+            "Device": "Headphone/Audio Device",
+            "Amount": 400
+        },
+
+		{
+            "Device": "Video Game Console",
+            "Amount": 500
+        }
+
+    ]
+}
